@@ -1,0 +1,6 @@
+# BEGIN AIOSEO REDIRECTS
+<IfModule mod_rewrite.c>
+RewriteEngine On
+Redirect 301 "/aioseo-test-server-redirects-fe74e8fe9be987bb49aeccad716a8348" "/aioseo-test-server-redirects-intercepted"
+</IfModule>
+# END AIOSEO REDIRECTS

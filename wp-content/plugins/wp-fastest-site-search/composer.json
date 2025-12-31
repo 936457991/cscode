@@ -1,0 +1,15 @@
+{
+    "name": "expertrec/wp-fastest-site-search",
+    "type": "wordpress-plugin",
+    "license": "GPLv2",
+    "authors": [
+        {
+            "name": "new melchizedec",
+            "email": "melchi@expertrec.com"
+        }
+    ],
+    "require": {
+        "smalot/pdfparser": "^2.10",
+        "symfony/polyfill-mbstring": "1.30.0"
+    }
+}
